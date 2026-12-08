@@ -3,10 +3,9 @@
     "renovate@44.247.1",
     "talosctl@1.14.7",
     "opencloud@8.1.0",
-    "opencode@2.4.4"
+    "opencode@latest"
   ],
   "env": {
-    "OPENCODE_CONFIG": ".agents/opencode.json",
     "KUBECONFIG":      "./kubeconfig"
   },
   "shell": {
