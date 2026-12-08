@@ -67,6 +67,7 @@ spec:
       containers:
       - name: keycloak-helper
         image: ghcr.io/thomasbuchinger/homelab-api:main
+        imagePullPolicy: Always
         command: ["/app/keycloak-helper"]
         ports:
         - name: http
