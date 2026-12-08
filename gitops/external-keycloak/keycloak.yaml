@@ -11,6 +11,7 @@ metadata:
   name: sso
 spec:
   instances: 1
+  image: quay.io/keycloak/keycloak:latest
   bootstrapAdmin:
     user:
       secret: "credential-sso-keycloak"
