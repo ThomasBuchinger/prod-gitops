@@ -44,6 +44,7 @@ spec:
     path: /mnt/user/data/kubernetes/syncthing
   mountOptions:
   - nfsvers=4.2
+  - noresv
   - retrans=3
   - ac         # Fileattribute cache
   - fsc        # File cache
@@ -67,6 +68,7 @@ spec:
     path: /mnt/user/lfs/kubernetes-lfs/syncthing-bs13
   mountOptions:
   - nfsvers=4.2
+  - noresv
   - retrans=3
   - ac         # Fileattribute cache
   - fsc        # File cache

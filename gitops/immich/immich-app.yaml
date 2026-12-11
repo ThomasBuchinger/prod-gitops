@@ -34,6 +34,7 @@ spec:
     path: /mnt/user/data/kubernetes/immich
   mountOptions:
   - nfsvers=4.2
+  - noresv
   - retrans=3
   - ac         # Fileattribute cache
   - fsc        # File cache

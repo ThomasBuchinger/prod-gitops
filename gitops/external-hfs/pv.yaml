@@ -55,6 +55,7 @@ spec:
     path: /mnt/user/
   mountOptions:
   - nfsvers=4.2
+  - noresv
   - retrans=3
   - ro         # ReadOnly
   - ac         # Fileattribute cache

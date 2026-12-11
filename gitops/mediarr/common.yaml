@@ -204,6 +204,7 @@ spec:
     path: /mnt/user/data/kubernetes/mediarr
   mountOptions:
   - nfsvers=4.2
+  - noresv
   - retrans=3
   - ac         # Fileattribute cache
   - fsc        # File cache
@@ -242,6 +243,7 @@ spec:
     path: /mnt/user/lfs/_Media
   mountOptions:
   - nfsvers=4.2
+  - noresv
   - retrans=3
   - ac         # Fileattribute cache
   - fsc        # File cache
