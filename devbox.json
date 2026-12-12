@@ -2,7 +2,7 @@
   "packages": [
     "renovate@44.247.1",
     "talosctl@1.14.7",
-    "opencloud@8.1.0",
+    "opencloud@9.2.0",
     "opencode@latest"
   ],
   "env": {
