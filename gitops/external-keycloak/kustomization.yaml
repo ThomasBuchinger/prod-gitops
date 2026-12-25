@@ -1,7 +1,7 @@
 namespace: keycloak
 
 resources:
-- github.com/keycloak/keycloak-k8s-resources/kubernetes?ref=26.8.2
+- github.com/keycloak/keycloak-k8s-resources/kubernetes?ref=26.8.4
 - https://raw.githubusercontent.com/keycloak/keycloak-realm-operator/main/deploy/crds/legacy.k8s.keycloak.org_keycloakclients_crd.yaml
 - https://raw.githubusercontent.com/keycloak/keycloak-realm-operator/main/deploy/crds/legacy.k8s.keycloak.org_keycloakusers_crd.yaml
 - https://raw.githubusercontent.com/keycloak/keycloak-realm-operator/main/deploy/role_binding.yaml
