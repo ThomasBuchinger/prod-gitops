@@ -7,7 +7,7 @@ spec:
   storage:
     size: 1Gi
     storageClass: "local-path"
-  imageName: ghcr.io/immich-app/postgres:19-vectorchord1.5.0-upgrade
+  imageName: ghcr.io/tensorchord/cloudnative-vectorchord:18.6-1.1.1
   postgresql:
     shared_preload_libraries:
       - "vchord.so"
