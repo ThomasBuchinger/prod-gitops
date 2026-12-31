@@ -1,13 +1,12 @@
 namespace: immich
 
 resources:
-- immich-app.yaml
 - postgres.yaml
 - external-route.yaml
-
+- valkey.yaml
 - immich-server.yaml
 - immich-ml.yaml
-- valkey.yaml
+- immich-pvc.yaml
 
 configMapGenerator:
 - name: immich-app-config
