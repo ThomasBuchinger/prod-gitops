@@ -93,7 +93,7 @@ spec:
       project: apps
       source:
         repoURL: https://github.com/thomasbuchinger/prod-gitops
-        targetRevision: fix-immich-route
+        targetRevision: main
         path: '{{path}}'
       destination:
         server: https://kubernetes.default.svc

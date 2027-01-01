@@ -7,7 +7,11 @@ spec:
   storage:
     size: 1Gi
     storageClass: "local-path"
-  imageName: ghcr.io/immich-app/postgres:19-vectorchord1.5.0-upgrade
+
+  # IMPORTANT: Keep using the tensorchord/cloudnative-vectorchord image to ensure upgrades work.
+  # Immich recommends these versions: PG 19 / vectorchord 1.5.0
+  # CNPG has problems upgrading Postgres with pg_upgrade. staying on pg 16 for now. target: ghcr.io/tensorchord/cloudnative-vectorchord:18.6-1.1.1
+  imageName: ghcr.io/tensorchord/cloudnative-vectorchord:16.15-1.1.1
   postgresql:
     shared_preload_libraries:
       - "vchord.so"
@@ -16,5 +20,6 @@ spec:
       # TODO: Use managed extensions (pg 18)
       postInitApplicationSQL:
         # Commands based on: https://immich.app/docs/administration/postgres-standalone/#without-superuser-permission
+        - ALTER USER app WITH SUPERUSER;
         - CREATE EXTENSION vchord CASCADE;
         - CREATE EXTENSION earthdistance CASCADE;
