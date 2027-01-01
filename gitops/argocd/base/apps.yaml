@@ -56,9 +56,6 @@ spec:
       - name: immich
         path: gitops/immich
         wave: "2"
-      - name: opencloud
-        path: gitops/opencloud
-        wave: "1"
       - name: mcp-kubernetes
         path: gitops/mcp-kubernetes
         wave: "1"
